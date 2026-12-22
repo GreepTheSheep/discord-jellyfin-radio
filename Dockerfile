@@ -1,5 +1,7 @@
 FROM node:lts
 
+LABEL org.opencontainers.image.source="https://github.com/GreepTheSheep/discord-jellyfin-radio"
+
 WORKDIR /home/node/app/
 COPY package.json /home/node/app/
 COPY src/ /home/node/app/src/
