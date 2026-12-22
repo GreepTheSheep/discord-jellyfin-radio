@@ -52,7 +52,7 @@ export const execute = async (interaction, commands, client) => {
         });
     }
 
-    embed.setThumbnail(client.radio.jellyfin.basePath + "/Items/" + nowPlayingItem.Id + "/Images/Primary");
+    embed.setThumbnail(client.radio.jellyfinPublicUrl + "/Items/" + nowPlayingItem.Id + "/Images/Primary");
 
     interaction.reply({
         embeds: [embed]

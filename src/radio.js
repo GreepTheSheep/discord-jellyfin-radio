@@ -12,6 +12,9 @@ class Radio {
         /** @type {import('@jellyfin/sdk/lib/api.js').Api} */
         this.jellyfin = api;
 
+        /** @type {string} */
+        this.jellyfinPublicUrl = (process.env.JELLYFIN_PUBLIC_URL || this.jellyfin.basePath).replace(/\/+$/, '');
+
         /** @type {import('@jellyfin/sdk/lib/generated-client/models/user-dto.js').UserDto} */
         this.user = user;
 
